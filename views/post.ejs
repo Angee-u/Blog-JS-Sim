@@ -1,0 +1,38 @@
+<%- include("partials/header.ejs") %>
+
+<div class="container mt-5">
+
+  <form class="mx-5 px-5" id="form-wrapper" method="POST" action="/post" enctype="multipart/form-data">
+
+    <div class="form-group">
+      <label for="title" class="form-label"> Title </label>
+      <input required type="text" name ="title" class="form-control" id="title" placeholder="Insert a title" value="">
+    </div>
+
+    <div class="form-group">
+      <label for="description" class="form-label"> Description </label>
+      <textarea name="description" id="description" class="form-control"> </textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="content" class="form-label"> Content </label>
+      <textarea name="content" id="content" class="form-control"> </textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="formFile" class="form-label">Insert a image</label>
+      <input class="form-control" type="file" id="formFile" name="image">
+    </div>
+
+    <container>
+      <button type="submit" class="btn btn-primary" > Save </button>
+      <button class="btn btn-info" type="button"> Edit </button>
+      <button class="btn btn-danger" type="button"> Delete </button>
+    </container>
+
+  </form>
+
+</div>
+
+
+<%- include("partials/footer.ejs") %>

@@ -1,0 +1,47 @@
+body {
+  background-color: rgb(0, 0, 0);
+}
+
+.tela {
+  color: rgb(21, 245, 186);
+}
+
+.wrapper-button {
+  display: flex;
+  justify-content: center;
+  
+  gap: 1rem;
+}
+
+.wrapper-button button {
+  font-size: 1rem;
+  font-family: 'Roboto', sans-serif;
+  
+  border: none;
+  outline: none;
+  padding: 10px 10px;
+  border-radius: 10px;
+  color: rgb(21, 245, 186);
+
+  transition: all 0.7s;
+}
+
+.wrapper-button button:hover {
+  transform: scale(1.1);
+}
+
+.form-group {
+  color: rgb(21, 245, 186);
+}
+
+#form-wrapper {
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.card-button-group {
+  display: flex;
+  gap: 10px;
+}
